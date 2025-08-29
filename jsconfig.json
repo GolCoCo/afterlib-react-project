@@ -1,0 +1,20 @@
+{
+	"compilerOptions": {
+		"baseUrl": "./",
+		"paths": {
+			"@fuse/*": ["./src/@fuse/*"],
+			"@history*": ["./src/@history"],
+			"@lodash": ["./src/@lodash"],
+			"@mock-api": ["./src/@mock-api"],
+			"app/auth": ["./src/app/auth"],
+			"app/store/*": ["./src/app/store/*"],
+			"app/shared-components/*": ["./src/app/shared-components/*"],
+			"app/utils/*": ["./src/app/utils/*"],
+			"app/configs/*": ["./src/app/configs/*"],
+			"app/theme-layouts/*": ["./src/app/theme-layouts/*"],
+			"app/AppContext": ["./src/app/AppContext"],
+			"app/main": ["./src/app/main"],
+			"app/constants": ["./src/app/constants"]
+		}
+	}
+}

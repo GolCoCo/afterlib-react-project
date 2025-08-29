@@ -1,0 +1,27 @@
+.afBrand svg {
+	margin-right: 5px;
+}
+
+.afBrand.woo svg {
+	max-height: 22px;
+	margin-top: -5px;
+	height: 22px;
+}
+
+.afBrand.google-analytics svg {
+	max-height: 15px;
+	margin-top: -6px;
+	height: 15px;
+}
+
+.afBrand.klarna svg {
+	max-height: 15px;
+	margin-top: -6px;
+	height: 15px;
+}
+
+.afBrand.square svg {
+	max-height: 15px;
+	margin-top: -6px;
+	height: 15px;
+}
